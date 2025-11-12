@@ -1,0 +1,8 @@
+id,date,category,description,amount,payment_method
+1,2024-08-15,Food,some of the foods,235.00,upi
+2,2024-12-01,Travel,Train ticket,500.00,Cash
+3,2024-06-06,Travel,mumbai,2000.00,Card
+4,2025-06-05,Food,for eating purpose,2500.00,Cash
+5,2025-06-03,Travel,trip,1500.00,UPI
+6,2025-05-06,Food,for Dinner,2500.00,UPI
+7,2025-01-03,Travel,Enjoy,20000.00,Cash
